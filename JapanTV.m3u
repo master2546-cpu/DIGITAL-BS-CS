@@ -1,25 +1,25 @@
 # EXTM3U
 
-#EXTINF:-1 tvg-id="nhk-g-tokyo" tvg-chno="011" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/NHK%E7%B7%8F%E5%90%88%E3%83%AD%E3%82%B42020-.png" group-title="JP",1 | 011 NHK 総合・東京
+#EXTINF:-1 tvg-id="nhk-g-tokyo" tvg-chno="011" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/NHK%E7%B7%8F%E5%90%88%E3%83%AD%E3%82%B42020-.png" group-title="JP",NHK 総合・東京
 https://tsb-mega.i9.ee/stream/nhkg_hevc_1080p
 
-#EXTINF:-1 tvg-id="nhk-g-yamagata" tvg-chno="011" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/NHK%E7%B7%8F%E5%90%88%E3%83%AD%E3%82%B42020-.png" group-title="JP",3 | 011 NHK 総合・山形
+#EXTINF:-1 tvg-id="nhk-g-yamagata" tvg-chno="031" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/NHK%E7%B7%8F%E5%90%88%E3%83%AD%E3%82%B42020-.png" group-title="JP",NHK 総合・山形
 https://tv-stream-test.daydreamer-json.cc/stream/a7dc7c1d8fb53cc99f9f92e528282578/hevc_1080_high/stream.m3u8
 
-#EXTINF:-1 tvg-id="yts" tvg-chno="051" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8lGuRPrgOBCQ7oh5U_HD0vpd0U3QNdqQFSUzNk6oVuA&s" group-title="JP",5 | 051 山形テレビ
+#EXTINF:-1 tvg-id="yts" tvg-chno="051" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8lGuRPrgOBCQ7oh5U_HD0vpd0U3QNdqQFSUzNk6oVuA&s" group-title="JP",山形テレビ
 https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/hevc_1080_high/stream.m3u8
 
-#EXTINF:-1 tvg-id="tuy" tvg-chno="061" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkJyRbv5O8EcAST_PxJ4kYyBdCz3hWwk52Gl00-Q9y3Q&s=10" group-title="JP",6 | 061 テレビユー山形
+#EXTINF:-1 tvg-id="tuy" tvg-chno="061" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkJyRbv5O8EcAST_PxJ4kYyBdCz3hWwk52Gl00-Q9y3Q&s=10" group-title="JP",テレビユー山形
 https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/hevc_1080_high/stream.m3u8
 
-#EXTINF:-1 tvg-id="sakuranbo" tvg-chno="081" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQImRz4pRjnO-DTijeexmprmhDwSkMjIZe29mmXGyvbZA&s=10" group-title="JP",8 | 081 さくらんぼテレビ
+#EXTINF:-1 tvg-id="sakuranbo" tvg-chno="081" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQImRz4pRjnO-DTijeexmprmhDwSkMjIZe29mmXGyvbZA&s=10" group-title="JP",さくらんぼテレビ
 https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/hevc_1080_high/stream.m3u8
 
-#EXTINF:-1 tvg-id="shop-channel" tvg-chno="055" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/premium/523.gif" group-title="JP Shopping",5 | 055 ショップチャンネル
+#EXTINF:-1 tvg-id="shop-channel" tvg-chno="055" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/premium/523.gif" group-title="JP Shopping",ショップチャンネル
 https://stream3.shopch.jp/HLS/master.m3u8
 
-#EXTINF:-1 tvg-id="qvc-jp" tvg-chno="161" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/premium/525.gif" group-title="JP Shopping",161 | 161 Q V C
+#EXTINF:-1 tvg-id="qvc-jp" tvg-chno="161" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/premium/525.gif" group-title="JP Shopping",Q V C
 https://d1flvb4iqlercm.cloudfront.net/r-channel/live.m3u8
 
-#EXTINF:-1 tvg-id="gstv" tvg-chno="257" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/premium/527.gif" group-title="JP Shopping",257 | 257 ジュエリー専門ch G S T V
+#EXTINF:-1 tvg-id="gstv" tvg-chno="257" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/premium/527.gif" group-title="JP Shopping",ジュエリー専門ch G S T V
 https://rch01e-alive-hls.akamaized.net/15bcd044c531aa99/out/v1/339db39dc83c421f94a8cebb777e4d02/index.m3u8
