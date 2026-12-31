@@ -12,7 +12,7 @@ https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa715609
 #EXTINF:-1 tvg-id="tuy" tvg-chno="061" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkJyRbv5O8EcAST_PxJ4kYyBdCz3hWwk52Gl00-Q9y3Q&s=10" group-title="デジタル",テレビユー山形
 https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/hevc_1080_high/stream.m3u8
 
-#EXTINF:-1 tvg-id="sakuranbo" tvg-chno="081" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQImRz4pRjnO-DTijeexmprmhDwSkMjIZe29mmXGyvbZA&s=10" group-title="CS",さくらんぼテレビ
+#EXTINF:-1 tvg-id="sakuranbo" tvg-chno="081" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQImRz4pRjnO-DTijeexmprmhDwSkMjIZe29mmXGyvbZA&s=10" group-title="デジタル",さくらんぼテレビ
 https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/hevc_1080_high/stream.m3u8
 
 #EXTINF:-1 tvg-id="shop-channel" tvg-chno="055" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/premium/523.gif" group-title="CS",ショップチャンネル
