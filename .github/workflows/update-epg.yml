@@ -2,8 +2,11 @@ name: Update Japan EPG
 
 on:
   schedule:
-    - cron: "0 18 * * *" # รันวันละ 1 ครั้ง (ปรับเวลาตามต้องการ)
-  workflow_dispatch: # เพิ่มปุ่ม Run workflow ให้กดเทสเองได้
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build-epg:
@@ -12,5 +15,20 @@ jobs:
       - name: Checkout repo
         uses: actions/checkout@v4
 
-      - name: Verify channels config
-        run: ls -la epg/channels-jp.xml
+      - name: Init guide.xml if missing
+        run: |
+          test -f epg/channels-jp.xml
+          mkdir -p epg
+          if [ ! -f epg/guide.xml ]; then
+            printf '<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="update-epg.yml"></tv>\n' > epg/guide.xml
+          fi
+
+      - name: Commit guide.xml
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add epg/guide.xml
+          if ! git diff --staged --quiet; then
+            git commit -m "Init epg/guide.xml"
+            git push
+          fi
