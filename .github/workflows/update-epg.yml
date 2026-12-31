@@ -3,7 +3,7 @@ name: Update Japan EPG
 on:
   schedule:
     - cron: "0 18 * * *"
- workflow_dispatch:
+  workflow_dispatch:
 
 permissions:
   contents: write
