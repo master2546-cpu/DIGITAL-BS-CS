@@ -1,4 +1,4 @@
-# EXTM3U
+#EXTM3U url-tvg="https://raw.githubusercontent.com/master2546-cpu/DIGITAL-BS-CS/main/epg/guide.xml"
 
 #EXTINF:-1 tvg-id="nhk-g-tokyo" tvg-chno="011" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/NHK%E7%B7%8F%E5%90%88%E3%83%AD%E3%82%B42020-.png" group-title="デジタル",NHK 総合・東京
 https://tsb-mega.i9.ee/stream/nhkg_hevc_1080p
