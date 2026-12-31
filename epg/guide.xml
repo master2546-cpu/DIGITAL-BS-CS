@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="test-epg">
-  <channel id="jp-test-1">
-    <display-name>NHK G</display-name>
-  </channel>
-  <programme start="20261231180000 +0700" stop="20261231210000 +0700" channel="jp-test-1">
-    <title lang="ja">ニュース7</title>
-  </programme>
-</tv>
