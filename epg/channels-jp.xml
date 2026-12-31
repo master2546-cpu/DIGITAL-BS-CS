@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <!-- โตเกียว (1 ช่อง) -->
+  <channel site="tvguide.myjcom.jp" lang="ja" xmltv_id="nhk-g-tokyo" site_id="1024_32736">NHK 総合・東京</channel>
+
+  <!-- ยามากาตะ (4 ช่อง) -->
+  <channel site="tvguide.myjcom.jp" lang="ja" xmltv_id="nhk-g-yamagata" site_id="19456_32448">NHK 総合・山形</channel>
+  <channel site="tvguide.myjcom.jp" lang="ja" xmltv_id="yts-yamagata" site_id="19480_32451">YTS 山形テレビ</channel>
+  <channel site="tvguide.myjcom.jp" lang="ja" xmltv_id="tuy-yamagata" site_id="19488_32452">TUY テレビユー山形</channel>
+  <channel site="tvguide.myjcom.jp" lang="ja" xmltv_id="say-yamagata" site_id="19496_32453">SAY さくらんぼテレビ</channel>
+
+  <!-- CS (3 ช่อง) -->
+  <channel site="skyperfectv.co.jp" lang="ja" xmltv_id="shop-channel" site_id="channel:CS055">ショップチャンネル</channel>
+  <channel site="skyperfectv.co.jp" lang="ja" xmltv_id="qvc-jp" site_id="channel:CS161">QVC</channel>
+  <channel site="skyperfectv.co.jp" lang="ja" xmltv_id="gstv" site_id="channel:527">GSTV</channel>
+</channels>
