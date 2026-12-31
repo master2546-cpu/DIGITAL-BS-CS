@@ -1,0 +1,16 @@
+name: Update Japan EPG
+
+on:
+  schedule:
+    - cron: "0 18 * * *" # รันวันละ 1 ครั้ง (ปรับเวลาตามต้องการ)
+  workflow_dispatch: # เพิ่มปุ่ม Run workflow ให้กดเทสเองได้
+
+jobs:
+  build-epg:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Verify channels config
+        run: ls -la epg/channels-jp.xml
